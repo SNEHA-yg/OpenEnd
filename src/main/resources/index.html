@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Recipe Book</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="container">
+    <!-- Header -->
+    <header class="site-header">
+        <div class="brand">
+            <!-- Your logo image -->
+            <img src="logo.png" alt="Recipe Book logo" class="logo" />
+            <div>
+                <h1>Recipe Book</h1>
+                <p class="muted">Minimal recipe manager — organize and browse your favourite dishes.</p>
+            </div>
+        </div>
+
+        <div class="actions">
+            <input
+                    type="text"
+                    class="search"
+                    placeholder="Search recipes or ingredients..."
+                    aria-label="Search"
+            />
+            <button class="primary">Add recipe</button>
+        </div>
+    </header>
+
+    <!-- Toolbar -->
+    <nav class="toolbar">
+        <div class="tags-wrap">
+            <span class="muted">Filter by tag:</span>
+            <div class="tag-list">
+                <button class="tag">Dessert</button>
+                <button class="tag">Quick</button>
+                <button class="tag">Dinner</button>
+                <button class="tag">Vegetarian</button>
+            </div>
+            <button class="ghost">Clear</button>
+        </div>
+
+        <div class="io-actions">
+            <button class="ghost">Export JSON</button>
+            <button class="ghost">Import JSON</button>
+        </div>
+    </nav>
+
+    <!-- Recipe Cards (static) -->
+    <main>
+        <section class="grid" aria-label="Recipes">
+            <!-- Card 1 -->
+            <article class="card">
+                <img
+                        src="https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg"
+                        alt="Chocolate chip cookies"
+                />
+                <div class="card-body">
+                    <h3>Chocolate Chip Cookies</h3>
+                    <p class="muted small">Bake 12 min • Dessert</p>
+                    <div class="card-tags">
+                        <span class="tag pill">Dessert</span>
+                        <span class="tag pill">Quick</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card">
+                <img
+                        src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+                        alt="Grilled chicken tacos"
+                />
+                <div class="card-body">
+                    <h3>Grilled Chicken Tacos</h3>
+                    <p class="muted small">Cook 15 min • Dinner</p>
+                    <div class="card-tags">
+                        <span class="tag pill">Dinner</span>
+                        <span class="tag pill">Quick</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card">
+                <img
+                        src="https://cookieandkate.com/images/2021/07/classic-margherita-pizza.jpg"
+                        alt="Margherita pizza"
+                />
+                <div class="card-body">
+                    <h3>Margherita Pizza</h3>
+                    <p class="muted small">Prep 15 min • Cook 15 min</p>
+                    <div class="card-tags">
+                        <span class="tag pill">Dinner</span>
+                        <span class="tag pill">Vegetarian</span>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer muted">
+        Built for you • Static HTML &amp; CSS recipe page
+    </footer>
+</div>
+</body>
+</html>
